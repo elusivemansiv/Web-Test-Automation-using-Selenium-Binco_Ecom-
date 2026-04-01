@@ -1,0 +1,3475 @@
+2026-04-01 12:26:58 DEBUG - Get settings from: settings.json
+2026-04-01 12:26:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:26:58 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:26:59 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:26:59 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:27:06 INFO - Browser 'Chrome' ready...
+2026-04-01 12:27:06 INFO - Maximizing browser window
+2026-04-01 12:27:07 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:27:09 INFO - Waiting for page to load
+2026-04-01 12:27:10 INFO - Link 'Login Link' :: Clicking
+2026-04-01 12:27:40 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binco – Buy &amp; Sell Everything</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<!-- ========== HERO ========== -->
+<!-- ========== DYNAMIC SLIDER ========== -->
+
+<!-- Fallback Hero if no sliders exist -->
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">🎉 New Arrivals Every Day</span>
+                <h1>Shop the Best Deals<br>on <span class="highlight">Everything</span></h1>
+                <p>From electronics to fashion — millions of items at unbeatable prices. Buy &amp; sell with confidence.</p>
+                <div class="hero-actions">
+                    <a href="/products/" class="btn-shop">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    
+                    <a href="/accounts/register/" class="btn-sell">Start Selling</a>
+                    
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card"><span class="stat-num">50K+</span><span class="stat-label">Products</span></div>
+                <div class="stat-card"><span class="stat-num">10K+</span><span class="stat-label">Sellers</span></div>
+                <div class="stat-card"><span class="stat-num">100K+</span><span class="stat-label">Buyers</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ========== PROMOTION CARDS ========== -->
+
+
+<!-- ========== CATEGORIES ========== -->
+
+<section class="section-block">
+    <div class="container">
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <a href="/products/" class="see-all">See All <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="categories-grid">
+            
+            <a href="/products/?category=clothingshoes-and-accessories" class="category-card">
+                <div class="cat-icon">
+                    <i class="fas fa-tshirt"></i>
+                    
+                </div>
+                <span>Clothing,Shoes and Accessories</span>
+            </a>
+            
+            <a href="/products/?category=jewelry-watches" class="category-card">
+                <div class="cat-icon">
+                    <i class="fa fa-diamond"></i>
+                    
+                </div>
+                <span>Jewelry &amp; Watches</span>
+            </a>
+            
+            <a href="/products/?category=bags" class="category-card">
+                <div class="cat-icon">
+                    <i class="fa fa-shopping-bag"></i>
+                    
+                </div>
+                <span>Bags</span>
+            </a>
+            
+            <a href="/products/?category=smart-phones" class="category-card">
+                <div class="cat-icon">
+                    <i class="fa fa-mobile-phone"></i>
+                    
+                </div>
+                <span>Smart Phones</span>
+            </a>
+            
+            <a href="/products/?category=computer-laptop" class="category-card">
+                <div class="cat-icon">
+                    <i class="fas fa-laptop"></i>
+                    
+                </div>
+                <span>Computer &amp; Laptop</span>
+            </a>
+            
+            <a href="/products/?category=televisions" class="category-card">
+                <div class="cat-icon">
+                    <i class="fa fa-television"></i>
+                    
+                </div>
+                <span>Televisions</span>
+            </a>
+            
+            <a href="/products/?category=sporting-goods" class="category-card">
+                <div class="cat-icon">
+                    <i class="fas fa-futbol"></i>
+                    
+                </div>
+                <span>Sporting Goods</span>
+            </a>
+            
+            <a href="/products/?category=home-garden" class="category-card">
+                <div class="cat-icon">
+                    <i class="fa fa-home"></i>
+                    
+                </div>
+                <span>Home &amp; Garden</span>
+            </a>
+            
+            <a href="/products/?category=motors" class="category-card">
+                <div class="cat-icon">
+                    <i class="fas fa-cogs"></i>
+                    
+                </div>
+                <span>Motors</span>
+            </a>
+            
+            <a href="/products/?category=washing-machine" class="category-card">
+                <div class="cat-icon">
+                    <i class="fas fa-jug-detergent"></i>
+                    
+                </div>
+                <span>Washing Machine</span>
+            </a>
+            
+        </div>
+    </div>
+</section>
+
+
+<!-- ========== FEATURED PRODUCTS ========== -->
+
+
+<!-- ========== DEALS BANNER ========== -->
+
+<section class="section-block deals-section">
+    <div class="container">
+        <div class="deals-header">
+            <div>
+                <h2>🔥 Hot Deals</h2>
+                <p>Limited time offers — grab them before they're gone!</p>
+            </div>
+            <a href="/products/?sort=newest" class="see-all light">View All Deals <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="products-grid">
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-11%</div>
+                <a href="/product/1/" class="product-img-wrap">
+                    
+                    <img src="/media/products/619vtVxyCqL._AC_UF8941000_QL80_.jpg" alt="Hawaiian Shirt for Men" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/1/">Hawaiian Shirt for Men</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳889.98</span>
+                        <span class="price-old">৳1000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/1/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/1/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-20%</div>
+                <a href="/product/2/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_1.png" alt="Slim fit jeans" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/2/">Slim fit jeans</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳1200.00</span>
+                        <span class="price-old">৳1500.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/2/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/2/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-5%</div>
+                <a href="/product/3/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_6.png" alt="Nike Men's P-6000 Shoe" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/3/">Nike Men's P-6000 Shoe</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳8500.00</span>
+                        <span class="price-old">৳9000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/3/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/3/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-20%</div>
+                <a href="/product/4/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_10.png" alt="Men's Suit and Pant" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/4/">Men's Suit and Pant</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳20000.00</span>
+                        <span class="price-old">৳25000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/4/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/4/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-7%</div>
+                <a href="/product/5/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_4.png" alt="VINTAGE 1964" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/5/">VINTAGE 1964</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳18500.00</span>
+                        <span class="price-old">৳20000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/5/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/5/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-13%</div>
+                <a href="/product/6/" class="product-img-wrap">
+                    
+                    <img src="/media/products/74504334-687f-424a-a123-545e3e645a3b.jpg" alt="Tote Bag" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/6/">Tote Bag</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳2000.00</span>
+                        <span class="price-old">৳2300.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/6/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/6/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-17%</div>
+                <a href="/product/7/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot.png" alt="DuroMax XP13000EH Generator" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/7/">DuroMax XP13000EH Generator</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳33000.00</span>
+                        <span class="price-old">৳40000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/7/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/7/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card dark-card">
+                <div class="sale-badge">-13%</div>
+                <a href="/product/8/" class="product-img-wrap">
+                    
+                    <img src="/media/products/images.jpg" alt="Samsung 32H5000F 32&quot; HD LED Smart TV" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    <h3 class="product-name"><a href="/product/8/">Samsung 32H5000F 32" HD LED Smart TV</a></h3>
+                    <div class="product-price">
+                        <span class="price-current">৳26000.00</span>
+                        <span class="price-old">৳30000.00</span>
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/8/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/8/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+<!-- ========== TRUST BADGES ========== -->
+<section class="trust-section">
+    <div class="container">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h4>Fast Delivery</h4>
+                <p>Delivered within 2-5 business days</p>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Secure Payment</h4>
+                <p>100% secure transactions</p>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-undo-alt"></i>
+                <h4>Easy Returns</h4>
+                <p>30-day hassle-free returns</p>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-headset"></i>
+                <h4>24/7 Support</h4>
+                <p>We're here when you need us</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== TRENDING ========== -->
+
+<section class="section-block">
+    <div class="container">
+        <div class="section-header">
+            <h2>🆕 New Arrivals</h2>
+            <a href="/products/?sort=newest" class="see-all">See All <i class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <a href="/product/10/" class="product-img-wrap">
+                    
+                    <img src="/media/products/s26-ulrtra-2-27-26-8_1.jpg" alt="Samsung Galaxy S26 Ultra 12GB/512GB" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Smart Phones</span>
+                    
+                    <h3 class="product-name"><a href="/product/10/">Samsung Galaxy S26 Ultra 12GB/512GB</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳199999.00</span>
+                        <span class="price-old">৳228999.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/10/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/10/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/9/" class="product-img-wrap">
+                    
+                    <img src="/media/products/fa607nug-rl144w-19-1-26-3.jpg" alt="ASUS TUF Gaming A16 Ryzen 7 7445HS 16&quot; FHD+ Gaming Laptop (FA607NUG-RL144W)" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Computer &amp; Laptop</span>
+                    
+                    <h3 class="product-name"><a href="/product/9/">ASUS TUF Gaming A16 Ryzen 7 7445HS 16" FHD+ Gaming Laptop (FA607NUG-RL144W)</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳69000.00</span>
+                        <span class="price-old">৳80000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/9/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/9/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/8/" class="product-img-wrap">
+                    
+                    <img src="/media/products/images.jpg" alt="Samsung 32H5000F 32&quot; HD LED Smart TV" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Televisions</span>
+                    
+                    <h3 class="product-name"><a href="/product/8/">Samsung 32H5000F 32" HD LED Smart TV</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳26000.00</span>
+                        <span class="price-old">৳30000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/8/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/8/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/7/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot.png" alt="DuroMax XP13000EH Generator" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Home &amp; Garden</span>
+                    
+                    <h3 class="product-name"><a href="/product/7/">DuroMax XP13000EH Generator</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳33000.00</span>
+                        <span class="price-old">৳40000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/7/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/7/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/6/" class="product-img-wrap">
+                    
+                    <img src="/media/products/74504334-687f-424a-a123-545e3e645a3b.jpg" alt="Tote Bag" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Bags</span>
+                    
+                    <h3 class="product-name"><a href="/product/6/">Tote Bag</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳2000.00</span>
+                        <span class="price-old">৳2300.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/6/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/6/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/5/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_4.png" alt="VINTAGE 1964" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Jewelry &amp; Watches</span>
+                    
+                    <h3 class="product-name"><a href="/product/5/">VINTAGE 1964</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳18500.00</span>
+                        <span class="price-old">৳20000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/5/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/5/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/4/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_10.png" alt="Men's Suit and Pant" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Clothing,Shoes and Accessories</span>
+                    
+                    <h3 class="product-name"><a href="/product/4/">Men's Suit and Pant</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳20000.00</span>
+                        <span class="price-old">৳25000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/4/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/4/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="/product/3/" class="product-img-wrap">
+                    
+                    <img src="/media/products/Screenshot_6.png" alt="Nike Men's P-6000 Shoe" loading="lazy">
+                    
+                </a>
+                <div class="product-info">
+                    
+                    <span class="product-cat">Clothing,Shoes and Accessories</span>
+                    
+                    <h3 class="product-name"><a href="/product/3/">Nike Men's P-6000 Shoe</a></h3>
+                    <div class="product-price">
+                        
+                        <span class="price-current">৳8500.00</span>
+                        <span class="price-old">৳9000.00</span>
+                        
+                    </div>
+                    <div class="product-actions">
+                        <a href="/cart/add/3/" class="btn-add-cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </a>
+                        <a href="/wishlist/add/3/" class="btn-wishlist">
+                            <i class="fas fa-heart"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 12:27:40 INFO - Closing browser
+2026-04-01 12:27:40 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:27:40 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:27:40 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:27:40 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:27:43 INFO - Browser 'Chrome' ready...
+2026-04-01 12:27:43 INFO - Maximizing browser window
+2026-04-01 12:27:43 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:27:43 INFO - Waiting for page to load
+2026-04-01 12:27:47 INFO - Label 'Home Page' :: Waiting for element to be displayed
+2026-04-01 12:28:17 DEBUG - No elements with locator 'By.ClassName[Contains]: header-links' were found in Displayed state
+2026-04-01 12:28:17 INFO - Label 'Home Page' :: Element has not become displayed after timeout
+2026-04-01 12:28:17 INFO - Closing browser
+2026-04-01 12:56:01 DEBUG - Get settings from: settings.json
+2026-04-01 12:56:02 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:56:02 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:56:02 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:56:02 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:56:12 INFO - Browser 'Chrome' ready...
+2026-04-01 12:56:12 INFO - Maximizing browser window
+2026-04-01 12:56:13 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:56:15 INFO - Closing browser
+2026-04-01 12:56:18 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:56:18 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:56:18 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:56:18 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:56:22 INFO - Browser 'Chrome' ready...
+2026-04-01 12:56:22 INFO - Maximizing browser window
+2026-04-01 12:56:22 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:56:25 INFO - Closing browser
+2026-04-01 12:57:49 DEBUG - Get settings from: settings.json
+2026-04-01 12:57:49 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:57:49 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:57:49 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:57:49 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:57:55 INFO - Browser 'Chrome' ready...
+2026-04-01 12:57:55 INFO - Maximizing browser window
+2026-04-01 12:57:55 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:57:59 INFO - Closing browser
+2026-04-01 12:58:00 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 12:58:00 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 12:58:00 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 12:58:00 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 12:58:03 INFO - Browser 'Chrome' ready...
+2026-04-01 12:58:03 INFO - Maximizing browser window
+2026-04-01 12:58:03 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 12:58:04 INFO - Closing browser
+2026-04-01 13:04:53 DEBUG - Get settings from: settings.json
+2026-04-01 13:04:53 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:04:53 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:04:54 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:04:54 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:04:59 INFO - Browser 'Chrome' ready...
+2026-04-01 13:04:59 INFO - Maximizing browser window
+2026-04-01 13:05:00 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:05:04 INFO - Waiting for page to load
+2026-04-01 13:05:04 INFO - Link 'Login Link' :: Clicking
+2026-04-01 13:05:05 INFO - Waiting for page to load
+2026-04-01 13:05:05 INFO - Text Field 'Email Field' :: Clearing
+2026-04-01 13:05:05 INFO - Text Field 'Email Field' :: Typing 'invalidEmail@test.com'
+2026-04-01 13:05:06 INFO - Text Field 'Password Field' :: Clearing
+2026-04-01 13:05:06 INFO - Text Field 'Password Field' :: Typing 'wrongPass123'
+2026-04-01 13:05:07 INFO - Button 'Login Button' :: Clicking
+2026-04-01 13:05:13 INFO - Waiting for page to load
+2026-04-01 13:05:13 INFO - Label 'Login Error Message' :: Waiting for element to be displayed
+2026-04-01 13:05:18 INFO - Closing browser
+2026-04-01 13:05:20 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:05:20 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:05:20 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:05:20 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:05:25 INFO - Browser 'Chrome' ready...
+2026-04-01 13:05:25 INFO - Maximizing browser window
+2026-04-01 13:05:25 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:05:30 INFO - Waiting for page to load
+2026-04-01 13:05:30 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:05:30 INFO - Link 'Login Link' :: Clicking
+2026-04-01 13:05:31 INFO - Waiting for page to load
+2026-04-01 13:05:31 INFO - Label 'Login Page' :: Waiting for element to be displayed
+2026-04-01 13:05:31 INFO - Text Field 'Email Field' :: Clearing
+2026-04-01 13:05:31 INFO - Text Field 'Email Field' :: Typing 'testuser@bincoecom.com'
+2026-04-01 13:05:32 INFO - Text Field 'Password Field' :: Clearing
+2026-04-01 13:05:32 INFO - Text Field 'Password Field' :: Typing 'P@ssw0rd123'
+2026-04-01 13:05:32 INFO - Button 'Login Button' :: Clicking
+2026-04-01 13:05:38 INFO - Waiting for page to load
+2026-04-01 13:05:38 INFO - Label 'Login Error Message' :: Waiting for element to be displayed
+2026-04-01 13:06:08 DEBUG - No elements with locator 'By.CssSelector: .message-error' were found in Displayed state
+2026-04-01 13:06:08 INFO - Label 'Login Error Message' :: Element has not become displayed after timeout
+2026-04-01 13:06:08 INFO - Closing browser
+2026-04-01 13:18:27 DEBUG - Get settings from: settings.json
+2026-04-01 13:18:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:18:28 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:18:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:18:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:18:33 INFO - Browser 'Chrome' ready...
+2026-04-01 13:18:33 INFO - Maximizing browser window
+2026-04-01 13:18:34 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:18:44 INFO - Waiting for page to load
+2026-04-01 13:18:45 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:18:45 INFO - Link 'Login Link' :: Clicking
+2026-04-01 13:18:46 INFO - Waiting for page to load
+2026-04-01 13:18:46 INFO - Label 'Login Page' :: Waiting for element to be displayed
+2026-04-01 13:18:46 INFO - Text Field 'Email Field' :: Clearing
+2026-04-01 13:18:46 INFO - Text Field 'Email Field' :: Typing 'Top_Ten'
+2026-04-01 13:18:48 INFO - Text Field 'Password Field' :: Clearing
+2026-04-01 13:18:48 INFO - Text Field 'Password Field' :: Typing '123456'
+2026-04-01 13:18:48 INFO - Button 'Login Button' :: Clicking
+2026-04-01 13:18:55 INFO - Waiting for page to load
+2026-04-01 13:18:55 INFO - Label 'Login Error Message' :: Waiting for element to be displayed
+2026-04-01 13:19:25 DEBUG - No elements with locator 'By.CssSelector: .message-error' were found in Displayed state
+2026-04-01 13:19:25 INFO - Label 'Login Error Message' :: Element has not become displayed after timeout
+2026-04-01 13:19:25 INFO - Closing browser
+2026-04-01 13:20:03 DEBUG - Get settings from: settings.json
+2026-04-01 13:20:03 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:20:03 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:20:03 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:20:03 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:20:08 INFO - Browser 'Chrome' ready...
+2026-04-01 13:20:09 INFO - Maximizing browser window
+2026-04-01 13:20:09 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:20:22 INFO - Waiting for page to load
+2026-04-01 13:20:22 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:20:22 INFO - Link 'Register Link' :: Clicking
+2026-04-01 13:20:23 INFO - Waiting for page to load
+2026-04-01 13:20:23 INFO - Label 'Register Page' :: Waiting for element to be displayed
+2026-04-01 13:20:23 INFO - Text Field 'First Name' :: Clearing
+2026-04-01 13:20:23 INFO - Text Field 'First Name' :: Typing 'Test'
+2026-04-01 13:20:24 INFO - Text Field 'Last Name' :: Clearing
+2026-04-01 13:20:24 INFO - Text Field 'Last Name' :: Typing 'User'
+2026-04-01 13:20:24 INFO - Text Field 'Email' :: Clearing
+2026-04-01 13:20:24 INFO - Text Field 'Email' :: Typing 'Top_Ten_ef3de@bincoecom.com'
+2026-04-01 13:20:25 INFO - Text Field 'Password' :: Clearing
+2026-04-01 13:20:25 INFO - Text Field 'Password' :: Typing '123456'
+2026-04-01 13:20:25 INFO - Text Field 'Confirm Password' :: Clearing
+2026-04-01 13:20:25 INFO - Text Field 'Confirm Password' :: Typing '123456'
+2026-04-01 13:20:26 INFO - Button 'Register Button' :: Clicking
+2026-04-01 13:20:26 INFO - Waiting for page to load
+2026-04-01 13:20:26 INFO - Label 'Registration Success Message' :: Waiting for element to be displayed
+2026-04-01 13:20:59 DEBUG - No elements with locator 'By.CssSelector: .result, .success-msg' were found in Displayed state
+2026-04-01 13:20:59 INFO - Label 'Registration Success Message' :: Element has not become displayed after timeout
+2026-04-01 13:20:59 INFO - Label 'Registration Success Message' :: Getting text from element
+2026-04-01 13:21:30 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account – Binco</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+            <h2>Create Your Account</h2>
+            <p>Join millions of buyers and sellers</p>
+        </div>
+        <form method="POST" class="auth-form">
+            <input type="hidden" name="csrfmiddlewaretoken" value="KdFYHyZzP7WdgOlDHBWCZsKinLGBGH4KwyC3nxV8hHxAspLnHJ9tsc7xC14JyCem">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" name="first_name" class="form-control" placeholder="First name" style="border: 3px solid red;">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" name="last_name" class="form-control" placeholder="Last name" style="border: 3px solid red;">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Username *</label>
+                    <input type="text" name="username" class="form-control" placeholder="Choose a username" required="">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Email *</label>
+                    <input type="email" name="email" class="form-control" placeholder="your@email.com" required="" style="border: 3px solid red;">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="password" id="password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('password', this)"></i>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Confirm Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="confirm_password" id="confirm_password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('confirm_password', this)"></i>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="auth-btn mt-4" style="border: 3px solid red;">Create Account</button>
+            <p class="auth-switch mt-3">Already have an account? <a href="/accounts/login/">Sign In</a></p>
+        </form>
+    </div>
+</div>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 13:21:30 INFO - Closing browser
+2026-04-01 13:22:41 DEBUG - Get settings from: settings.json
+2026-04-01 13:22:41 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:22:41 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:22:41 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:22:41 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:22:47 INFO - Browser 'Chrome' ready...
+2026-04-01 13:22:47 INFO - Maximizing browser window
+2026-04-01 13:22:48 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:22:53 INFO - Waiting for page to load
+2026-04-01 13:22:54 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:22:54 INFO - Link 'Register Link' :: Clicking
+2026-04-01 13:22:55 INFO - Waiting for page to load
+2026-04-01 13:22:55 INFO - Label 'Register Page' :: Waiting for element to be displayed
+2026-04-01 13:22:55 INFO - Text Field 'First Name' :: Clearing
+2026-04-01 13:22:55 INFO - Text Field 'First Name' :: Typing 'Test'
+2026-04-01 13:22:56 INFO - Text Field 'Last Name' :: Clearing
+2026-04-01 13:22:56 INFO - Text Field 'Last Name' :: Typing 'User'
+2026-04-01 13:22:56 INFO - Text Field 'Email' :: Clearing
+2026-04-01 13:22:56 INFO - Text Field 'Email' :: Typing 'Top_Ten_5d837@bincoecom.com'
+2026-04-01 13:22:57 INFO - Text Field 'Password' :: Clearing
+2026-04-01 13:22:57 INFO - Text Field 'Password' :: Typing '123456'
+2026-04-01 13:22:57 INFO - Text Field 'Confirm Password' :: Clearing
+2026-04-01 13:22:57 INFO - Text Field 'Confirm Password' :: Typing '123456'
+2026-04-01 13:22:58 INFO - Button 'Register Button' :: Clicking
+2026-04-01 13:22:58 INFO - Waiting for page to load
+2026-04-01 13:22:58 INFO - Label 'Registration Success Message' :: Waiting for element to be displayed
+2026-04-01 13:23:28 DEBUG - No elements with locator 'By.CssSelector: .result, .success-msg' were found in Displayed state
+2026-04-01 13:23:28 INFO - Label 'Registration Success Message' :: Element has not become displayed after timeout
+2026-04-01 13:23:28 INFO - Label 'Registration Success Message' :: Getting text from element
+2026-04-01 13:23:59 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account – Binco</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+            <h2>Create Your Account</h2>
+            <p>Join millions of buyers and sellers</p>
+        </div>
+        <form method="POST" class="auth-form">
+            <input type="hidden" name="csrfmiddlewaretoken" value="77WcPdoHJvOI0O286SkcvZlEa4c2rRsHAnI0oD7hbXfaV3jRQCBtmtyxjXBqDEKo">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" name="first_name" class="form-control" placeholder="First name" style="border: 3px solid red;">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" name="last_name" class="form-control" placeholder="Last name" style="border: 3px solid red;">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Username *</label>
+                    <input type="text" name="username" class="form-control" placeholder="Choose a username" required="">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Email *</label>
+                    <input type="email" name="email" class="form-control" placeholder="your@email.com" required="" style="border: 3px solid red;">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="password" id="password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('password', this)"></i>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Confirm Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="confirm_password" id="confirm_password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('confirm_password', this)"></i>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="auth-btn mt-4" style="border: 3px solid red;">Create Account</button>
+            <p class="auth-switch mt-3">Already have an account? <a href="/accounts/login/">Sign In</a></p>
+        </form>
+    </div>
+</div>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 13:23:59 INFO - Closing browser
+2026-04-01 13:24:55 DEBUG - Get settings from: settings.json
+2026-04-01 13:24:55 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:24:55 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:24:55 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:24:55 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:25:01 INFO - Browser 'Chrome' ready...
+2026-04-01 13:25:01 INFO - Maximizing browser window
+2026-04-01 13:25:01 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:25:13 INFO - Waiting for page to load
+2026-04-01 13:25:13 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:25:14 INFO - Link 'Register Link' :: Clicking
+2026-04-01 13:25:15 INFO - Waiting for page to load
+2026-04-01 13:25:15 INFO - Label 'Register Page' :: Waiting for element to be displayed
+2026-04-01 13:25:16 INFO - Text Field 'First Name' :: Clearing
+2026-04-01 13:25:16 INFO - Text Field 'First Name' :: Typing 'Test'
+2026-04-01 13:25:17 INFO - Text Field 'Last Name' :: Clearing
+2026-04-01 13:25:17 INFO - Text Field 'Last Name' :: Typing 'User'
+2026-04-01 13:25:18 INFO - Text Field 'User Name' :: Clearing
+2026-04-01 13:25:18 INFO - Text Field 'User Name' :: Typing 'Top_Ten_5e5c2@bincoecom.com'
+2026-04-01 13:25:19 INFO - Text Field 'Password' :: Clearing
+2026-04-01 13:25:19 INFO - Text Field 'Password' :: Typing '123456'
+2026-04-01 13:25:20 INFO - Text Field 'Confirm Password' :: Clearing
+2026-04-01 13:25:20 INFO - Text Field 'Confirm Password' :: Typing '123456'
+2026-04-01 13:25:20 INFO - Button 'Register Button' :: Clicking
+2026-04-01 13:25:21 INFO - Waiting for page to load
+2026-04-01 13:25:21 INFO - Label 'Registration Success Message' :: Waiting for element to be displayed
+2026-04-01 13:25:51 DEBUG - No elements with locator 'By.CssSelector: .result, .success-msg' were found in Displayed state
+2026-04-01 13:25:51 INFO - Label 'Registration Success Message' :: Element has not become displayed after timeout
+2026-04-01 13:25:51 INFO - Label 'Registration Success Message' :: Getting text from element
+2026-04-01 13:26:22 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account – Binco</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+            <h2>Create Your Account</h2>
+            <p>Join millions of buyers and sellers</p>
+        </div>
+        <form method="POST" class="auth-form">
+            <input type="hidden" name="csrfmiddlewaretoken" value="v0tlghpDGhyYYNyyr8DAjo6rlOf3ET84e3LIlACoJ3hO2saz1aURwu6dgh1ds7Kb">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" name="first_name" class="form-control" placeholder="First name" style="border: 3px solid red;">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" name="last_name" class="form-control" placeholder="Last name" style="border: 3px solid red;">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Username *</label>
+                    <input type="text" name="username" class="form-control" placeholder="Choose a username" required="" style="border: 3px solid red;">
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Email *</label>
+                    <input type="email" name="email" class="form-control" placeholder="your@email.com" required="">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="password" id="password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('password', this)"></i>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Confirm Password *</label>
+                    <div class="password-group">
+                        <input type="password" name="confirm_password" id="confirm_password" class="form-control" placeholder="••••••••" required="" style="border: 3px solid red;">
+                        <i class="fas fa-eye password-toggle" onclick="togglePassword('confirm_password', this)"></i>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="auth-btn mt-4" style="border: 3px solid red;">Create Account</button>
+            <p class="auth-switch mt-3">Already have an account? <a href="/accounts/login/">Sign In</a></p>
+        </form>
+    </div>
+</div>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 13:26:22 INFO - Closing browser
+2026-04-01 13:33:26 DEBUG - Get settings from: settings.json
+2026-04-01 13:33:26 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:33:26 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:33:26 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:33:26 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:33:41 INFO - Browser 'Chrome' ready...
+2026-04-01 13:33:41 INFO - Maximizing browser window
+2026-04-01 13:33:42 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:33:48 INFO - Waiting for page to load
+2026-04-01 13:33:48 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:33:48 INFO - Link 'Register Link' :: Clicking
+2026-04-01 13:33:49 INFO - Waiting for page to load
+2026-04-01 13:33:49 INFO - Label 'Register Page' :: Waiting for element to be displayed
+2026-04-01 13:33:49 INFO - Text Field 'First Name' :: Clearing
+2026-04-01 13:33:49 INFO - Text Field 'First Name' :: Typing 'Test'
+2026-04-01 13:33:50 INFO - Text Field 'Last Name' :: Clearing
+2026-04-01 13:33:50 INFO - Text Field 'Last Name' :: Typing 'User'
+2026-04-01 13:33:50 INFO - Text Field 'User Name' :: Clearing
+2026-04-01 13:33:50 INFO - Text Field 'User Name' :: Typing 'Top_Ten_59d0c'
+2026-04-01 13:33:51 INFO - Text Field 'Email' :: Clearing
+2026-04-01 13:33:51 INFO - Text Field 'Email' :: Typing 'test_a5576@bincoecom.com'
+2026-04-01 13:33:51 INFO - Text Field 'Password' :: Clearing
+2026-04-01 13:33:51 INFO - Text Field 'Password' :: Typing '123456'
+2026-04-01 13:33:52 INFO - Text Field 'Confirm Password' :: Clearing
+2026-04-01 13:33:52 INFO - Text Field 'Confirm Password' :: Typing '123456'
+2026-04-01 13:33:52 INFO - Button 'Register Button' :: Clicking
+2026-04-01 13:33:58 INFO - Waiting for page to load
+2026-04-01 13:33:58 INFO - Label 'Registration Success Message' :: Waiting for element to be displayed
+2026-04-01 13:34:28 DEBUG - No elements with locator 'By.CssSelector: .result, .success-msg' were found in Displayed state
+2026-04-01 13:34:28 INFO - Label 'Registration Success Message' :: Element has not become displayed after timeout
+2026-04-01 13:34:28 INFO - Label 'Registration Success Message' :: Getting text from element
+2026-04-01 13:34:58 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In – Binco</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+<div class="container mt-3" id="django-messages">
+    
+    
+    
+</div>
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+            <h2>Welcome Back!</h2>
+            <p>Sign in to your Binco account</p>
+        </div>
+        <form method="POST" class="auth-form">
+            <input type="hidden" name="csrfmiddlewaretoken" value="9xKLREINL6cMLp7CuP48uci8fLbUxL2SMfD3LbVLUyqzgc1LHiCUQa0BlhJjCxym">
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input type="text" name="username" class="form-control" placeholder="Enter your username" required="" autofocus="">
+            </div>
+            <div class="mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <label class="form-label mb-0">Password</label>
+                    <a href="#" class="forgot-password-link">Forgot Password?</a>
+                </div>
+                <div class="password-group">
+                    <input type="password" name="password" id="password" class="form-control" placeholder="••••••••" required="">
+                    <i class="fas fa-eye password-toggle" onclick="togglePassword('password', this)"></i>
+                </div>
+            </div>
+            <button type="submit" class="auth-btn">Sign In</button>
+            <p class="auth-switch mt-3">Don't have an account? <a href="/accounts/register/">Register</a></p>
+        </form>
+    </div>
+</div>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 13:34:58 INFO - Closing browser
+2026-04-01 13:35:32 DEBUG - Get settings from: settings.json
+2026-04-01 13:35:32 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ..\\Resources
+2026-04-01 13:35:32 DEBUG - Got browser capabilities from settings file: 
+enableVNC: True,
+unhandledPromptBehavior: ignore
+2026-04-01 13:35:32 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2026-04-01 13:35:33 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2026-04-01 13:35:56 INFO - Browser 'Chrome' ready...
+2026-04-01 13:35:56 INFO - Maximizing browser window
+2026-04-01 13:35:56 INFO - Navigate to URL - 'https://bincoecom.stradigtech.com'
+2026-04-01 13:36:11 INFO - Waiting for page to load
+2026-04-01 13:36:11 INFO - Label 'Home Page View' :: Waiting for element to be displayed
+2026-04-01 13:36:11 INFO - Link 'Register Link' :: Clicking
+2026-04-01 13:36:13 INFO - Waiting for page to load
+2026-04-01 13:36:13 INFO - Label 'Register Page' :: Waiting for element to be displayed
+2026-04-01 13:36:13 INFO - Text Field 'First Name' :: Clearing
+2026-04-01 13:36:13 INFO - Text Field 'First Name' :: Typing 'Test'
+2026-04-01 13:36:14 INFO - Text Field 'Last Name' :: Clearing
+2026-04-01 13:36:14 INFO - Text Field 'Last Name' :: Typing 'User'
+2026-04-01 13:36:15 INFO - Text Field 'User Name' :: Clearing
+2026-04-01 13:36:15 INFO - Text Field 'User Name' :: Typing 'Top_Ten_55106'
+2026-04-01 13:36:16 INFO - Text Field 'Email' :: Clearing
+2026-04-01 13:36:16 INFO - Text Field 'Email' :: Typing 'test_f30ab@bincoecom.com'
+2026-04-01 13:36:18 INFO - Text Field 'Password' :: Clearing
+2026-04-01 13:36:18 INFO - Text Field 'Password' :: Typing '123456'
+2026-04-01 13:36:19 INFO - Text Field 'Confirm Password' :: Clearing
+2026-04-01 13:36:19 INFO - Text Field 'Confirm Password' :: Typing '123456'
+2026-04-01 13:36:19 INFO - Button 'Register Button' :: Clicking
+2026-04-01 13:36:22 INFO - Waiting for page to load
+2026-04-01 13:36:22 INFO - Label 'Registration Success Message' :: Waiting for element to be displayed
+2026-04-01 13:36:52 DEBUG - No elements with locator 'By.CssSelector: .result, .success-msg' were found in Displayed state
+2026-04-01 13:36:52 INFO - Label 'Registration Success Message' :: Element has not become displayed after timeout
+2026-04-01 13:36:52 INFO - Label 'Registration Success Message' :: Getting text from element
+2026-04-01 13:37:22 DEBUG - Page source:
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In – Binco</title>
+    <meta name="description" content="Binco is Bangladesh's leading marketplace to buy and sell new and used items.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    
+    <link rel="stylesheet" href="/static/css/style.css">
+    
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="top-bar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>🇧🇩 Free shipping on orders over ৳2000</span>
+        <div class="d-flex gap-3">
+            
+                <a href="/accounts/login/">Sign In</a>
+                <a href="/accounts/register/">Register</a>
+            
+        </div>
+    </div>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="main-navbar">
+    <div class="container">
+        <div class="navbar-inner">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" style="border:none; background:transparent; font-size:24px; color:var(--text); padding-right:15px; cursor:pointer;">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo -->
+            <a href="/" class="brand-logo me-auto me-lg-0">
+                <span class="logo-bi">Bin</span><span class="logo-nco">co</span>
+            </a>
+
+            <!-- Search Bar -->
+            <form class="search-bar" method="GET" action="/products/">
+                <input type="text" name="q" placeholder="Search for anything..." value="" id="search-input">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                
+                <a href="/cart/" class="nav-action-btn cart-btn">
+                    <div class="cart-icon-wrap">
+                        <i class="fas fa-shopping-cart"></i>
+                        
+                    </div>
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ========== OFFCANVAS MOBILE MENU ========== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <!-- Auth / Account Mobile -->
+        <div class="p-3 border-bottom bg-light">
+            
+                <div class="d-flex gap-2">
+                    <a href="/accounts/login/" class="btn btn-outline-primary flex-grow-1">Sign In</a>
+                    <a href="/accounts/register/" class="btn btn-primary flex-grow-1">Register</a>
+                </div>
+            
+        </div>
+        
+        <!-- Categories Mobile -->
+        <div class="p-3">
+            <h6 class="text-uppercase text-muted fw-bold mb-3" style="font-size: 13px;">Categories</h6>
+            <div class="d-flex flex-column gap-3">
+                <a href="/products/" class="d-flex align-items-center text-dark text-decoration-none fw-medium">
+                    All Categories
+                </a>
+                
+                <a href="/products/?category=clothingshoes-and-accessories" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-tshirt text-primary me-3 w-15px text-center"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+                
+                <a href="/products/?category=jewelry-watches" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-diamond text-primary me-3 w-15px text-center"></i>
+                    Jewelry &amp; Watches
+                </a>
+                
+                <a href="/products/?category=bags" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-shopping-bag text-primary me-3 w-15px text-center"></i>
+                    Bags
+                </a>
+                
+                <a href="/products/?category=smart-phones" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-mobile-phone text-primary me-3 w-15px text-center"></i>
+                    Smart Phones
+                </a>
+                
+                <a href="/products/?category=computer-laptop" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-laptop text-primary me-3 w-15px text-center"></i>
+                    Computer &amp; Laptop
+                </a>
+                
+                <a href="/products/?category=televisions" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-television text-primary me-3 w-15px text-center"></i>
+                    Televisions
+                </a>
+                
+                <a href="/products/?category=sporting-goods" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-futbol text-primary me-3 w-15px text-center"></i>
+                    Sporting Goods
+                </a>
+                
+                <a href="/products/?category=home-garden" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fa fa-home text-primary me-3 w-15px text-center"></i>
+                    Home &amp; Garden
+                </a>
+                
+                <a href="/products/?category=motors" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-cogs text-primary me-3 w-15px text-center"></i>
+                    Motors
+                </a>
+                
+                <a href="/products/?category=washing-machine" class="d-flex align-items-center text-dark text-decoration-none">
+                    <i class="fas fa-jug-detergent text-primary me-3 w-15px text-center"></i>
+                    Washing Machine
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CATEGORY BAR ========== -->
+<div class="category-bar d-none d-lg-block">
+    <div class="container">
+        <ul class="category-nav">
+            <li><a href="/products/" class="active">All</a></li>
+            
+            <li>
+                <a href="/products/?category=clothingshoes-and-accessories" class="">
+                    <i class="fas fa-tshirt"></i>
+                    Clothing,Shoes and Accessories
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=jewelry-watches" class="">
+                    <i class="fa fa-diamond"></i>
+                    Jewelry &amp; Watches
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=bags" class="">
+                    <i class="fa fa-shopping-bag"></i>
+                    Bags
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=smart-phones" class="">
+                    <i class="fa fa-mobile-phone"></i>
+                    Smart Phones
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=computer-laptop" class="">
+                    <i class="fas fa-laptop"></i>
+                    Computer &amp; Laptop
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=televisions" class="">
+                    <i class="fa fa-television"></i>
+                    Televisions
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=sporting-goods" class="">
+                    <i class="fas fa-futbol"></i>
+                    Sporting Goods
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=home-garden" class="">
+                    <i class="fa fa-home"></i>
+                    Home &amp; Garden
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=motors" class="">
+                    <i class="fas fa-cogs"></i>
+                    Motors
+                </a>
+            </li>
+            
+            <li>
+                <a href="/products/?category=washing-machine" class="">
+                    <i class="fas fa-jug-detergent"></i>
+                    Washing Machine
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</div>
+
+<!-- ========== TOAST NOTIFICATIONS ========== -->
+<div id="toast-container" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2000;"></div>
+
+<!-- ========== MESSAGES ========== -->
+
+<div class="container mt-3" id="django-messages">
+    
+    
+    
+</div>
+
+
+<!-- ========== MAIN CONTENT ========== -->
+<main>
+    
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+            <h2>Welcome Back!</h2>
+            <p>Sign in to your Binco account</p>
+        </div>
+        <form method="POST" class="auth-form">
+            <input type="hidden" name="csrfmiddlewaretoken" value="O0lR1NT4M5OQbhte9y0d5nBOVQt1Wxt3AlUGWB6TmrDpIKfY5eLfH7JHv38cxI50">
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input type="text" name="username" class="form-control" placeholder="Enter your username" required="" autofocus="">
+            </div>
+            <div class="mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <label class="form-label mb-0">Password</label>
+                    <a href="#" class="forgot-password-link">Forgot Password?</a>
+                </div>
+                <div class="password-group">
+                    <input type="password" name="password" id="password" class="form-control" placeholder="••••••••" required="">
+                    <i class="fas fa-eye password-toggle" onclick="togglePassword('password', this)"></i>
+                </div>
+            </div>
+            <button type="submit" class="auth-btn">Sign In</button>
+            <p class="auth-switch mt-3">Don't have an account? <a href="/accounts/register/">Register</a></p>
+        </form>
+    </div>
+</div>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-bi">Bin</span><span class="logo-nco">co</span></div>
+                <p>Bangladesh's trusted marketplace to buy and sell everything.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="/products/">All Products</a></li>
+                    <li><a href="/products/?sort=price_asc">Best Deals</a></li>
+                    
+                    <li><a href="/products/?category=clothingshoes-and-accessories">Clothing,Shoes and Accessories</a></li>
+                    
+                    <li><a href="/products/?category=jewelry-watches">Jewelry &amp; Watches</a></li>
+                    
+                    <li><a href="/products/?category=bags">Bags</a></li>
+                    
+                    <li><a href="/products/?category=smart-phones">Smart Phones</a></li>
+                    
+                    <li><a href="/products/?category=computer-laptop">Computer &amp; Laptop</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/login/">Sign In</a></li>
+                    <li><a href="/accounts/register/">Register</a></li>
+                    
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Sell</h4>
+                <ul>
+                    
+                    <li><a href="/accounts/become-seller/">Become a Seller</a></li>
+                    
+                </ul>
+                <h4 class="mt-3">Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope me-1"></i> support@binco.com</li>
+                    <li><i class="fas fa-phone me-1"></i> +880 1700-000000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Binco Ecommerce. All rights reserved.</p>
+            <div class="payment-badges">
+                <span>bKash</span><span>Nagad</span><span>Visa</span><span>MasterCard</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const id = 'toast-' + Date.now();
+        const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+        const color = type === 'success' ? 'var(--success)' : 'var(--danger)';
+        
+        const toastHtml = `
+            <div id="${id}" class="toast show animate__animated animate__fadeInUp" role="alert" aria-live="assertive" aria-atomic="true" style="background: #fff; border-left: 5px solid ${color}; min-width: 250px; border-radius: 8px; box-shadow: var(--shadow-hover);">
+                <div class="toast-body d-flex align-items-center gap-2 p-3">
+                    <i class="fas ${icon}" style="color: ${color}; font-size: 1.2rem;"></i>
+                    <div class="flex-grow-1 fw-medium" style="color: var(--text); font-size: 14px;">${message}</div>
+                    <button type="button" class="btn-close ms-2" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+            </div>
+        `;
+        container.insertAdjacentHTML('beforeend', toastHtml);
+        
+        const toastElement = document.getElementById(id);
+        setTimeout(() => {
+            if (toastElement) {
+                toastElement.classList.replace('animate__fadeInUp', 'animate__fadeOutDown');
+                setTimeout(() => toastElement.remove(), 500);
+            }
+        }, 4000);
+    }
+
+    function updateCartBadge(count) {
+        let badge = document.querySelector('.cart-badge');
+        if (count > 0) {
+            if (!badge) {
+                const iconWrap = document.querySelector('.cart-icon-wrap');
+                badge = document.createElement('span');
+                badge.className = 'cart-badge';
+                iconWrap.appendChild(badge);
+            }
+            badge.innerText = count;
+        } else if (badge) {
+            badge.remove();
+        }
+    }
+
+    // Auto-hide Django alerts
+    document.addEventListener('DOMContentLoaded', function() {
+        const alerts = document.querySelectorAll('#django-messages .alert');
+        alerts.forEach(alert => {
+            setTimeout(() => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            }, 5000);
+        });
+    });
+
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+</script>
+
+
+</body></html>
+2026-04-01 13:37:22 INFO - Closing browser
